@@ -18,12 +18,12 @@ Rekomandohet rezervimi i tavolinës paraprakisht ose mbërritja përpara hapjes 
 Rezultati i analizës së sentimentit:
 A. Identifikimi i elementeve pozitive, negative dhe neutrale
 Pas analizimit të vlerësimit, Inteligjenca Artificiale i ndan komentet e klientit në tri kategori kryesore:
-Kategoria Elementet e identifikuara
+Kategoria Elementet e identifikuara:
 Pozitive: Cilësia e mirë e ushqimit, shumëllojshmëria e gatimeve, shërbimi i të gjitha pjatave në të njëjtën kohë, parkimi falas të dielave dhe gjatë festave, mundësia për të ngrënë jashtë gjatë verës.
 Negative: Shërbimi i ngadaltë gjatë fundjavave, zhurma e lartë kur restoranti është plot, çmimet e larta dhe pamundësia për të përdorur ambientet e jashtme gjatë dimrit.
 Neutrale:  Këshilla për të rezervuar tavolinën paraprakisht ose për të mbërritur përpara hapjes së restorantit për të shmangur pritjen.
 
-B. Vlerësimi i përgjithshëm i sentimentit
+B. Vlerësimi i përgjithshëm i sentimentit:
 Analiza e sentimentit tregon se përshtypja e përgjithshme e klientit është e përzier, por anon paksa nga ana pozitive.
 Klienti shpreh kënaqësi për cilësinë dhe shumëllojshmërinë e ushqimit. Disa gatime, si raviolit me spinaq dhe djathë, linguinit me fruta deti dhe mishi i viçit me salcë Marsala, kanë lënë një përshtypje veçanërisht të mirë.
 Megjithatë, klienti evidenton edhe disa probleme, si shërbimi i ngadaltë gjatë fundjavave, zhurma e tepërt dhe çmimet e larta.
