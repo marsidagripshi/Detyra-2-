@@ -34,7 +34,7 @@ Përgjigjet e pyetjeve:
 Nga ana tjetër, klienti përmend disa mangësi që ndikojnë në kënaqësinë e tij, si shërbimi i ngadaltë gjatë fundjavave, zhurma e lartë dhe çmimet e shtrenjta.
 Prandaj, mund të themi se restoranti ka një ofertë të mirë gastronomike, por duhet të përmirësojë disa aspekte të shërbimit dhe ambientit.
 
-2.Po, restoranti mund të ndërmarrë disa masa për të përmirësuar përvojën dhe kënaqësinë e klientëve.
+2. Po, restoranti mund të ndërmarrë disa masa për të përmirësuar përvojën dhe kënaqësinë e klientëve.
 Përmirësimi i shërbimit gjatë fundjavave: Të punësojë staf shtesë ose të organizojë më mirë oraret e punonjësve gjatë periudhave me fluks të lartë klientësh.
 Reduktimi i zhurmës: Të përdorë materiale izoluese të zërit dhe elemente akustike për të krijuar një ambient më të qetë.
 Përmirësimi i çmimeve: Të ofrojë menu më ekonomike, kombinime gatimesh dhe oferta speciale.
@@ -42,14 +42,14 @@ Organizimi i rezervimeve: Të krijojë një sistem rezervimi online për të shm
 Përmirësimi i ambienteve të brendshme: Të sigurojë një ambient të ngrohtë dhe komod gjatë muajve të dimrit.
 Këto masa do të ndihmonin në rritjen e kënaqësisë së klientëve dhe në përmirësimin e përvojës së tyre.
 
-3.Po, nga analiza e komentit dallohen disa faktorë që krijojnë përshtypje negative te klientët:
+3. Po, nga analiza e komentit dallohen disa faktorë që krijojnë përshtypje negative te klientët:
 Shërbimi i ngadaltë: Gjatë fundjavave restoranti ka shumë klientë, gjë që shkakton vonesa në shërbim.
 Niveli i lartë i zhurmës: Kur restoranti është plot, zhurma e tepërt e bën më të vështirë komunikimin dhe ul rehatinë e klientëve.
 Çmimet e larta: Kostot e larta bëjnë që klientët të mos e konsiderojnë restorantin si një vend të përshtatshëm për vizita të shpeshta.
 Kufizimi i ngrënies në ambientet e jashtme: Kjo mundësi është e disponueshme vetëm gjatë muajve të ngrohtë, duke kufizuar alternativat gjatë dimrit.
 Këta faktorë ndikojnë negativisht në kënaqësinë e klientëve dhe mund t'i dekurajojnë ata që të rikthehen në restorant.
 
-4.Bazuar në analizën e sentimentit, do t'i rekomandoja restorantit ndryshimet e mëposhtme:
+4. Bazuar në analizën e sentimentit, do t'i rekomandoja restorantit ndryshimet e mëposhtme:
 Organizimi më i mirë i stafit: Të ketë më shumë punonjës gjatë fundjavave dhe orareve me fluks të lartë, në mënyrë që shërbimi të jetë më i shpejtë.
 Përmirësimi i ambientit: Të vendosen materiale që thithin zhurmën, si panele akustike dhe elemente të tjera izoluese.
 Rishikimi i çmimeve: Të ofrohen alternativa më ekonomike, menu ditore dhe promocione, pa cenuar cilësinë e ushqimit.
