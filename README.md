@@ -15,13 +15,13 @@ Restoranti ofron mundësi për të ngrënë në ambientet e jashtme gjatë muajv
 Personalisht, do ta vizitoja këtë restorant vetëm për raste të veçanta ose gjatë pushimeve, sepse çmimet janë mjaft të larta. Parkimi është falas të dielave dhe gjatë festave zyrtare.
 Rekomandohet rezervimi i tavolinës paraprakisht ose mbërritja përpara hapjes së restorantit, në mënyrë që të shmanget pritja.”
 
-Rezultati i analizës së sentimentit
+Rezultati i analizës së sentimentit:
 A. Identifikimi i elementeve pozitive, negative dhe neutrale
 Pas analizimit të vlerësimit, Inteligjenca Artificiale i ndan komentet e klientit në tri kategori kryesore:
 Kategoria Elementet e identifikuara
-Pozitive Cilësia e mirë e ushqimit, shumëllojshmëria e gatimeve, shërbimi i të gjitha pjatave në të njëjtën kohë, parkimi falas të dielave dhe gjatë festave, mundësia për të ngrënë jashtë gjatë verës.
-Negative Shërbimi i ngadaltë gjatë fundjavave, zhurma e lartë kur restoranti është plot, çmimet e larta dhe pamundësia për të përdorur ambientet e jashtme gjatë dimrit.
-Neutrale Këshilla për të rezervuar tavolinën paraprakisht ose për të mbërritur përpara hapjes së restorantit për të shmangur pritjen.
+Pozitive: Cilësia e mirë e ushqimit, shumëllojshmëria e gatimeve, shërbimi i të gjitha pjatave në të njëjtën kohë, parkimi falas të dielave dhe gjatë festave, mundësia për të ngrënë jashtë gjatë verës.
+Negative: Shërbimi i ngadaltë gjatë fundjavave, zhurma e lartë kur restoranti është plot, çmimet e larta dhe pamundësia për të përdorur ambientet e jashtme gjatë dimrit.
+Neutrale:  Këshilla për të rezervuar tavolinën paraprakisht ose për të mbërritur përpara hapjes së restorantit për të shmangur pritjen.
 
 B. Vlerësimi i përgjithshëm i sentimentit
 Analiza e sentimentit tregon se përshtypja e përgjithshme e klientit është e përzier, por anon paksa nga ana pozitive.
